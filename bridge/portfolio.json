@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0",
-  "exported_at": "2026-12-09T08:10:00-05:00",
-  "source": "Robinhood MCP (live, pre-market 2026-12-09 / audit run 2026-12-09 13:07 UTC)",
-  "quote_date": "2026-12-08",
+  "exported_at": "2026-12-11T08:10:00-05:00",
+  "source": "Robinhood MCP (live, pre-market 2026-12-11 / audit run 2026-12-11 13:07 UTC)",
+  "quote_date": "2026-12-10",
   "accounts": [
     {
       "label": "main",
       "account_ref": "1686",
       "type": "margin",
       "mandate": "core + contracted satellites; full critical-thinking channel",
-      "total_value_usd": 14409.24,
-      "equity_value_usd": 6975.69,
+      "total_value_usd": 14338.43,
+      "equity_value_usd": 6904.89,
       "crypto_value_usd": 0.12,
       "cash_usd": 7433.43,
       "pending_deposits_usd": 0,
@@ -20,68 +20,54 @@
           "symbol": "VOO",
           "qty": 5.0,
           "avg_cost": 686.34,
-          "last_close": 665.88,
-          "unrealized_pnl": -102.3,
+          "last_close": 646.73,
+          "unrealized_pnl": -198.05,
           "bucket": "etf"
         },
         {
           "symbol": "QQQM",
           "qty": 8.0,
           "avg_cost": 295.41,
-          "last_close": 267.53,
-          "unrealized_pnl": -223.04,
+          "last_close": 260.51,
+          "unrealized_pnl": -279.2,
           "bucket": "etf"
         },
         {
           "symbol": "VXUS",
           "qty": 2.0,
           "avg_cost": 86.88,
-          "last_close": 80.28,
-          "unrealized_pnl": -13.2,
+          "last_close": 78.13,
+          "unrealized_pnl": -17.5,
           "bucket": "etf"
         },
         {
           "symbol": "SNDK",
           "qty": 8.0,
           "avg_cost": 205.69,
-          "last_close": 89.6,
-          "unrealized_pnl": -928.72,
+          "last_close": 85.43,
+          "unrealized_pnl": -962.08,
           "bucket": "semis",
-          "flag": "NO CONTRACT — VIOLATION; opened 2026-08-19 (1 sh @1645.54 pre-split; qty/cost consistent with 8:1 split, est); -56.4%"
+          "flag": "NO CONTRACT — VIOLATION; opened 2026-08-19 (1 sh @1645.54 pre-split; qty/cost consistent with 8:1 split, est); -58.5%"
         },
         {
           "symbol": "MU",
           "qty": 1.0,
           "avg_cost": 695.51,
-          "last_close": 665.15,
-          "unrealized_pnl": -30.36,
+          "last_close": 709.77,
+          "unrealized_pnl": 14.26,
           "bucket": "semis",
           "flag": "NO CONTRACT — VIOLATION; opened 2026-11-30 (ext hours); earnings 2026-12-17 pm"
         }
       ],
-      "closed_since_last_snapshot": [
-        "SPCX",
-        "INTC",
-        "HOOD",
-        "KO",
-        "SNDK(6/12 lot)",
-        "SMCI",
-        "AAPL",
-        "PG",
-        "TQQQ",
-        "QNT",
-        "WDC",
-        "MUU",
-        "NVDA (short round trip 12/2-12/3)"
-      ]
+      "closed_since_last_snapshot": []
     },
     {
       "label": "agentic",
       "account_ref": "4830",
       "type": "cash",
       "mandate": "written-off experimental sandbox; event-driven alpha trades <= $20 each; growth mandate, idle capital is a violation",
-      "total_value_usd": 178.2,
-      "equity_value_usd": 119.23,
+      "total_value_usd": 176.09,
+      "equity_value_usd": 117.12,
       "cash_usd": 58.97,
       "pending_deposits_usd": 0,
       "buying_power_usd": 58.97,
@@ -90,8 +76,8 @@
           "symbol": "SMCI",
           "qty": 0.5,
           "avg_cost": 30.36,
-          "last_close": 22.34,
-          "unrealized_pnl": -4.01,
+          "last_close": 22.37,
+          "unrealized_pnl": -3.99,
           "bucket": "event",
           "flag": "STOP BREACHED (27.50 close) — first close below 2026-07-02, continuously below since 2026-11-12"
         },
@@ -99,22 +85,21 @@
           "symbol": "QQQ",
           "qty": 0.136411,
           "avg_cost": 733.08,
-          "last_close": 649.73,
-          "unrealized_pnl": -11.37,
+          "last_close": 632.6,
+          "unrealized_pnl": -13.71,
           "bucket": "etf"
         },
         {
           "symbol": "SMH",
           "qty": 0.0468,
           "avg_cost": 641.03,
-          "last_close": 422.91,
-          "unrealized_pnl": -10.21,
+          "last_close": 413.49,
+          "unrealized_pnl": -10.65,
           "bucket": "etf"
         }
       ],
-      "closed_since_last_snapshot": [
-        "COO (sold 2026-06-17 @65.71, realized -0.83)"
-      ]
+      "closed_since_last_snapshot": []
     }
-  ]
+  ],
+  "note": "No equity orders in either account since 2026-12-04; positions unchanged vs 2026-12-09 snapshot."
 }
